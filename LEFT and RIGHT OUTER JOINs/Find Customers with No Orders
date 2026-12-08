@@ -1,0 +1,8 @@
+SELECT
+  c.id,
+  c.first_name,
+  c.city
+FROM customers c
+LEFT JOIN orders o
+  ON c.id = o.cust_id
+WHERE o.order_details IS NULL;
