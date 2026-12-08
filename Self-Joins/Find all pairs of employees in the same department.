@@ -1,0 +1,8 @@
+SELECT
+  a.first_name AS employee1,
+  b.first_name AS employee2,
+  a.department
+FROM employee a
+JOIN employee b
+  ON  a.department = b.department
+  AND  a.first_name <> b.first_name;
