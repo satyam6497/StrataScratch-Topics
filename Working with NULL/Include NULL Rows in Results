@@ -1,0 +1,6 @@
+SELECT
+  user_id,
+  user_name,
+  phone_number
+FROM fintech_app_users
+WHERE phone_number <> '555-1234' OR phone_number IS NULL;
