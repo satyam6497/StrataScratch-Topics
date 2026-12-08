@@ -1,0 +1,7 @@
+SELECT DISTINCT country, count(DISTINCT au.unit_id) as apartment_count
+FROM airbnb_hosts ah
+JOIN airbnb_units au
+ON ah.host_id = au.host_id
+WHERE ah.age < 30 AND au.unit_type = 'Apartment'
+GROUP BY au.country
+ORDER BY apartment_count DESC;
