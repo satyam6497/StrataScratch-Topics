@@ -1,0 +1,5 @@
+SELECT
+  user_id,
+  user_name,
+  COALESCE(phone_number, 'NO PHONE') as 'phone_number'
+FROM fintech_app_users;
