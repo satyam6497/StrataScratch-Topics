@@ -1,0 +1,8 @@
+SELECT DISTINCT
+  a.first_name AS higher_earner,
+  a.department,
+  a.salary
+FROM employees a
+JOIN employees b
+  ON a.department = b.department
+  AND  a.salary > b.salary;
