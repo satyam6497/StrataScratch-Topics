@@ -1,0 +1,2 @@
+SELECT ROUND(100*SUM(CASE WHEN country = 'USA' AND status = 'open' THEN 1 ELSE 0 END)/COUNT(*),2) as pct_users
+FROM fb_active_users;
