@@ -1,0 +1,3 @@
+SELECT type, ROUND(SUM(CASE WHEN processed IS TRUE THEN 1 ELSE 0 END)/COUNT(*),2) as processed_rate
+FROM facebook_complaints
+GROUP BY type;
