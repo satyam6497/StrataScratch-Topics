@@ -1,0 +1,5 @@
+SELECT
+  SUM(CASE WHEN salary < 75000 THEN 1 ELSE 0 END) AS under_75k,
+  SUM(CASE WHEN salary >= 75000  AND salary < 100000 THEN 1 ELSE 0 END) AS mid_range,
+  SUM(CASE WHEN salary > 100000 THEN 1 ELSE 0 END) AS over_100k
+FROM techcorp_workforce;
