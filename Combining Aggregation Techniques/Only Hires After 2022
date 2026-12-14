@@ -1,0 +1,6 @@
+SELECT
+  department,
+  COUNT(*) AS emp_count
+FROM techcorp_workforce
+WHERE joining_date > '2022-01-01'
+GROUP BY department;
