@@ -1,0 +1,8 @@
+SELECT
+  company_id,
+  COUNT(*) AS chinese_speakers
+FROM playbook_users
+WHERE language = 'chinese'
+GROUP BY company_id
+HAVING COUNT(company_id) >= 2
+ORDER BY COUNT(*) DESC;
