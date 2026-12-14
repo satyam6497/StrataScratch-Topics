@@ -1,0 +1,4 @@
+SELECT
+  department, COUNT(*) as employee_count
+FROM techcorp_workforce
+GROUP BY department;
